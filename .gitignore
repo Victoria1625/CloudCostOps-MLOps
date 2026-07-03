@@ -1,0 +1,64 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Variáveis de ambiente
+.env
+
+# Modelos e artefatos locais
+*.pkl
+*.joblib
+models/*.pkl
+models/*.joblib
+models/model_metadata.json
+
+# Dados gerados
+data/raw/*.csv
+data/processed/*.csv
+data/production/*.csv
+data/predictions/*.csv
+
+# Relatórios gerados
+reports/model_metrics/*.json
+reports/model_metrics/*.txt
+reports/model_metrics/*.csv
+reports/model_metrics/*.png
+reports/drift_reports/*.json
+reports/drift_reports/*.html
+reports/anomaly_reports/*.json
+reports/anomaly_reports/*.csv
+reports/monitoring/*.json
+
+# MLflow
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
